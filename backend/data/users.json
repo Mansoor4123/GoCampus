@@ -1,0 +1,51 @@
+[
+  {
+    "id": "T001",
+    "name": "Dr. Sarah Khan",
+    "email": "sarah@campus.edu",
+    "password": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+    "role": "teacher"
+  },
+  {
+    "id": "T002",
+    "name": "Prof. Ahmed Ali",
+    "email": "ahmed@campus.edu",
+    "password": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+    "role": "teacher"
+  },
+  {
+    "id": "S001",
+    "name": "Mansoor Ahmad",
+    "email": "mansoor@campus.edu",
+    "password": "703b0a3d6ad75b649a28adde7d83c6251da457549263bc7ff45ec709b0a8448b",
+    "role": "student"
+  },
+  {
+    "id": "S002",
+    "name": "Ayesha Siddiqui",
+    "email": "ayesha@campus.edu",
+    "password": "703b0a3d6ad75b649a28adde7d83c6251da457549263bc7ff45ec709b0a8448b",
+    "role": "student"
+  },
+  {
+    "id": "S003",
+    "name": "Bilal Hassan",
+    "email": "bilal@campus.edu",
+    "password": "703b0a3d6ad75b649a28adde7d83c6251da457549263bc7ff45ec709b0a8448b",
+    "role": "student"
+  },
+  {
+    "id": "S004",
+    "name": "Fatima Noor",
+    "email": "fatima@campus.edu",
+    "password": "703b0a3d6ad75b649a28adde7d83c6251da457549263bc7ff45ec709b0a8448b",
+    "role": "student"
+  },
+  {
+    "id": "S005",
+    "name": "Zain Malik",
+    "email": "zain@campus.edu",
+    "password": "703b0a3d6ad75b649a28adde7d83c6251da457549263bc7ff45ec709b0a8448b",
+    "role": "student"
+  }
+]

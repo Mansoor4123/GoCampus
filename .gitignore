@@ -1,0 +1,22 @@
+.DS_Store
+
+# Backend artifacts
+backend/uploads/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/_old_nm/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json

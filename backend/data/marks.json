@@ -1,0 +1,56 @@
+[
+  {
+    "id": "M1007",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "examType": "midterm",
+    "score": 98,
+    "maxScore": 100,
+    "teacherId": "T001"
+  },
+  {
+    "id": "M002",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "examType": "midterm",
+    "score": 72,
+    "maxScore": 100,
+    "teacherId": "T001"
+  },
+  {
+    "id": "M003",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "examType": "midterm",
+    "score": 91,
+    "maxScore": 100,
+    "teacherId": "T001"
+  },
+  {
+    "id": "M004",
+    "subjectId": "SUB002",
+    "studentId": "S001",
+    "examType": "quiz",
+    "score": 18,
+    "maxScore": 20,
+    "teacherId": "T001"
+  },
+  {
+    "id": "M005",
+    "subjectId": "SUB003",
+    "studentId": "S001",
+    "examType": "assignment",
+    "score": 45,
+    "maxScore": 50,
+    "teacherId": "T002"
+  },
+  {
+    "id": "M006",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "examType": "final",
+    "score": 78,
+    "maxScore": 100,
+    "teacherId": "T001"
+  }
+]

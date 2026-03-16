@@ -1,0 +1,32 @@
+[
+  {
+    "id": "NOTE1008",
+    "subjectId": "SUB001",
+    "title": "dsa ",
+    "content": "learn bfs and dfs",
+    "fileName": "",
+    "fileUrl": "",
+    "teacherId": "T001",
+    "createdAt": "2026-02-22T00:25:52.228489+05:30"
+  },
+  {
+    "id": "NOTE1001",
+    "subjectId": "SUB001",
+    "title": "ddd",
+    "content": "rajnish",
+    "fileName": "",
+    "fileUrl": "",
+    "teacherId": "T001",
+    "createdAt": "2026-02-28T11:15:21.020962+05:30"
+  },
+  {
+    "id": "NOTE1001",
+    "subjectId": "SUB001",
+    "title": "Academic calender",
+    "content": "its is your academic calender for the year 2025-26",
+    "fileName": "ACADEMIC CALENDAR 2025-2026_20250618110640.pdf",
+    "fileUrl": "/uploads/1773638945_ACADEMIC CALENDAR 2025-2026_20250618110640.pdf",
+    "teacherId": "T001",
+    "createdAt": "2026-03-16T10:59:05.436359+05:30"
+  }
+]

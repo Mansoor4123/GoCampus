@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ANN001",
+    "title": "Welcome to Spring 2026",
+    "content": "Classes begin on February 9th. Please check your schedules and ensure all prerequisites are met.",
+    "teacherId": "T001",
+    "author": "Dr. Sarah Khan",
+    "createdAt": "2026-02-22T00:16:00.302995+05:30"
+  },
+  {
+    "id": "ANN002",
+    "title": "Mid-Term Schedule Released",
+    "content": "Mid-term examinations will be held from March 15-20. Detailed timetable is available on the notice board.",
+    "teacherId": "T002",
+    "author": "Prof. Ahmed Ali",
+    "createdAt": "2026-02-22T00:16:00.303124+05:30"
+  },
+  {
+    "id": "ANN1009",
+    "title": "GO ",
+    "content": "GO LECTURE IS CANCELLED FOR TODAY",
+    "teacherId": "T001",
+    "author": "Dr. Sarah Khan",
+    "createdAt": "2026-02-22T00:26:24.145913+05:30"
+  }
+]

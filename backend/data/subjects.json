@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SUB001",
+    "name": "Data Structures \u0026 Algorithms",
+    "code": "CS201",
+    "teacherId": "T001"
+  },
+  {
+    "id": "SUB002",
+    "name": "Operating Systems",
+    "code": "CS301",
+    "teacherId": "T001"
+  },
+  {
+    "id": "SUB003",
+    "name": "Database Management",
+    "code": "CS302",
+    "teacherId": "T002"
+  },
+  {
+    "id": "SUB004",
+    "name": "Software Engineering",
+    "code": "CS401",
+    "teacherId": "T002"
+  }
+]

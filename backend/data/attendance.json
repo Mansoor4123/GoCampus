@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ATT001",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "date": "2026-02-10",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT002",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "date": "2026-02-10",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT003",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "date": "2026-02-10",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT004",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "date": "2026-02-11",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT005",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "date": "2026-02-11",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT006",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "date": "2026-02-11",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT007",
+    "subjectId": "SUB002",
+    "studentId": "S001",
+    "date": "2026-02-10",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT008",
+    "subjectId": "SUB002",
+    "studentId": "S002",
+    "date": "2026-02-10",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT009",
+    "subjectId": "SUB003",
+    "studentId": "S001",
+    "date": "2026-02-12",
+    "status": "present",
+    "markedBy": "T002"
+  },
+  {
+    "id": "ATT010",
+    "subjectId": "SUB003",
+    "studentId": "S002",
+    "date": "2026-02-12",
+    "status": "absent",
+    "markedBy": "T002"
+  },
+  {
+    "id": "ATT1001",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "date": "2026-02-23",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1002",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "date": "2026-02-23",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1003",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "date": "2026-02-23",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1004",
+    "subjectId": "SUB001",
+    "studentId": "S004",
+    "date": "2026-02-23",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1005",
+    "subjectId": "SUB001",
+    "studentId": "S005",
+    "date": "2026-02-23",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1002",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "date": "2026-02-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1003",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "date": "2026-02-12",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1004",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "date": "2026-02-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1005",
+    "subjectId": "SUB001",
+    "studentId": "S004",
+    "date": "2026-02-12",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1006",
+    "subjectId": "SUB001",
+    "studentId": "S005",
+    "date": "2026-02-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1001",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "date": "2026-03-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1002",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "date": "2026-03-12",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1003",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "date": "2026-03-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1004",
+    "subjectId": "SUB001",
+    "studentId": "S004",
+    "date": "2026-03-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1005",
+    "subjectId": "SUB001",
+    "studentId": "S005",
+    "date": "2026-03-12",
+    "status": "absent",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1002",
+    "subjectId": "SUB001",
+    "studentId": "S001",
+    "date": "2026-03-16",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1003",
+    "subjectId": "SUB001",
+    "studentId": "S002",
+    "date": "2026-03-16",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1004",
+    "subjectId": "SUB001",
+    "studentId": "S003",
+    "date": "2026-03-16",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1005",
+    "subjectId": "SUB001",
+    "studentId": "S004",
+    "date": "2026-03-16",
+    "status": "present",
+    "markedBy": "T001"
+  },
+  {
+    "id": "ATT1006",
+    "subjectId": "SUB001",
+    "studentId": "S005",
+    "date": "2026-03-16",
+    "status": "present",
+    "markedBy": "T001"
+  }
+]
